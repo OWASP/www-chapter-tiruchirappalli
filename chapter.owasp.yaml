@@ -1,0 +1,24 @@
+leaders:
+  - name: Jaswanthravichandran
+    email: jaswanth.jaswanthravichandra@owasp.org
+    github: Jaswanthravichandran
+  - name: Ranjith Sengottuvel Pooranesan
+    email: ranjith.senottuvelpooranesan@owasp.org
+location:
+  country: India
+  country_code: IN
+  region: Tamil Nadu
+  city: Tiruchirappalli
+  latitude: 10.804973
+  longitude: 78.6870296
+meetup_group: https://lnkd.in/gx6u4WWT
+name: OWASP Tiruchirappalli
+repositories:
+  - name: www-chapter-tiruchirappalli
+    url: https://github.com/OWASP/www-chapter-tiruchirappalli
+    description: OWASP Foundation Web Repository
+tags:
+  - custom-tag-1
+  - custom-tag-2
+  - custom-tag-3
+website: https://owasp.org/www-chapter-tiruchirappalli
